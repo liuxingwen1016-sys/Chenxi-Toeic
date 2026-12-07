@@ -1,0 +1,10 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/GoalSettings",
+    "pages/Guard",
+    "pages/Quiz",
+    "pages/LearnDetail",
+    "pages/MockReport"
+  ]
+}

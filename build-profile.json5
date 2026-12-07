@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "/Users/cch/.ohos/config/default_ToeicApp_gqRqKzJl_zpoejeoHbG_9Q4tUZYZf8unHwADXN1Ej6k=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001BD765DD5150BE8F2FBD6B1D7F634D1562116EAD8180EE29F7D6BFF8C77AC06A89E4248F6627093D",
+          "profile": "/Users/cch/.ohos/config/default_ToeicApp_gqRqKzJl_zpoejeoHbG_9Q4tUZYZf8unHwADXN1Ej6k=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "/Users/cch/.ohos/config/default_ToeicApp_gqRqKzJl_zpoejeoHbG_9Q4tUZYZf8unHwADXN1Ej6k=.p12",
+          "storePassword": "0000001B5134B945257DD52AD6153276642EC6734267D565FEA1C63DB1FBFE58D35B6B9EFBE86A88235C11"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compatibleSdkVersion": "26.0.0",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        },
+        "targetSdkVersion": "26.0.0"
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug"
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
